@@ -1,0 +1,2 @@
+Step 1->1: Actions->(h,r,s) = [6, 240, 1], Reward = 0.9039, stop_cnt = 0, acc = 90.3886810863555
+Step 1->2: Actions->(h,r,s) = [1, 240, 1], Reward = 0.9146, stop_cnt = 0, acc = 91.46202634574728
